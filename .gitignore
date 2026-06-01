@@ -1,0 +1,42 @@
+# Large model files
+*.bin
+*.onnx
+*.pth
+*.pt
+*.weights
+*.gguf
+*.ckpt
+
+# Datasets
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+python/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
